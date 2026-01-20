@@ -1,0 +1,224 @@
+#navbber{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    background-color: #EEEDE7;
+    text-decoration: none;
+    padding: 0%;
+    margin: 0%;
+}
+
+#right-nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#middle-nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#middle-nav li{
+    list-style-type: none;
+}
+#middle-nav li a{
+    text-decoration: none;
+    color: black;
+}
+
+#left-nav a{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    list-style-type: none;
+    gap: 10px;
+}
+#left-nav material-icons a {
+    text-decoration: none;
+}
+
+#section{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #E8E6DE;
+    padding: 0%;
+    margin: 0%;
+}
+
+#text-section{
+    font: bold;
+    font-size: 32px;
+    color: #503217;
+}
+
+#button-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    background-color: #503217;
+    color: white;
+    border-radius: 10px;
+}
+
+#c-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+#Category {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 20px; 
+  justify-content: center; 
+  padding: 20px;
+}
+
+#Category div {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  text-align: center;
+  width: 150px;  
+  border: 1px solid black;         
+}
+
+#Category img {
+  width: 60px;            
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 10px;    
+}
+
+#Category h5 {
+  margin: 5px 0;          
+  font-size: 18px;
+  color: #503217;
+}
+
+#Category p {
+  margin: 0;
+  font-size: 14px;
+  color: #777;            
+}
+
+#div2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 50px;
+}
+
+.div3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    border: 1px solid yellow;
+    padding: 18px;
+    margin: 10px;
+    height: 210px;
+}
+
+.div4{
+    height: auto;
+    width: auto;
+}
+
+#section-4-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 24px;
+    margin-bottom: 12px;
+}
+
+#section-4-banner{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 7px;
+    margin-bottom: 20px;
+}
+
+.ban{
+    border: 2px solid yellow;
+    padding: 8px;
+    margin: 10px;
+
+}
+#g{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+#xxxx{
+    background-color: #E8E6DE;
+}
+
+#xx{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 24px;
+    margin-bottom: 20px;
+}
+
+#xyx{
+    display: grid ;
+    grid-template-columns: auto auto auto auto;
+    margin-top: 10px;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    
+}
+
+.xyxy{
+    width: auto;
+}
+
+#footer{
+    background-color: #E2DFCF;
+    height: 300px;
+    padding: 36px;
+}
+
+#nav{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+}
+
+#nav-left{
+    display: flex;
+    justify-content: first baseline;
+    align-items: center;
+}
+#nav-left ul{
+    list-style-type: none;
+}
+
+#nav-middle1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#navv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
